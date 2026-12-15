@@ -1,0 +1,19 @@
+FinTrack Financial Report
+
+Category Summary
+Food: $515.50
+Month 1: OVER BUDGET
+Month 4: OVER BUDGET
+Month 9: OVER BUDGET
+Month 12: OVER BUDGET
+Transportation: $190.00
+Fitness: $50.00
+Shopping: $135.00
+
+Monthly Spending Matrix
+Category               1       2       3       4       5       6       7       8       9      10      11      12
+Fitness             0.00   25.00    0.00    0.00    0.00    0.00    0.00   25.00    0.00    0.00    0.00    0.00
+Food               85.50   35.00    0.00   95.00   40.00    0.00    0.00    0.00  110.00    0.00   45.00  105.00
+Income              0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00    0.00
+Shopping            0.00    0.00   75.00    0.00    0.00    0.00   60.00    0.00    0.00    0.00    0.00    0.00
+Transportation     45.00    0.00    0.00   50.00    0.00    0.00    0.00    0.00    0.00   55.00    0.00   40.00
